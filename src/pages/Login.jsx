@@ -303,8 +303,19 @@ function Login() {
           </button>
         </form>
 
-        <div style={{ marginTop: "20px", fontSize: "12px", color: "#64748b" }}>
-          Developed by <strong>Ravada Khageswar Rao</strong>
+        <div style={{ marginTop: "20px", fontSize: "12px", color: "#64748b", textAlign: "center", lineHeight: "1.7" }}>
+          <div>Developed by <strong>Ravada Khageswararao</strong> (Full-Stack Developer • S/o Manmadharao)</div>
+          <div style={{ marginTop: "4px", fontSize: "11px" }}>
+            <a href="https://khageswararao-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ color: "#0284c7", textDecoration: "none" }}>Portfolio</a>
+            {" • "}
+            <a href="https://lendswift-loan-application-three-chi.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ color: "#0284c7", textDecoration: "none" }}>LendSwift</a>
+            {" • "}
+            <a href="https://harbour-link-one.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ color: "#0284c7", textDecoration: "none" }}>Harbour Link</a>
+            {" • "}
+            <a href="https://github.com/khageswararao-ship-it" target="_blank" rel="noopener noreferrer" style={{ color: "#0284c7", textDecoration: "none" }}>GitHub</a>
+            {" • "}
+            <a href="https://www.linkedin.com/in/khageswararao-ravada/" target="_blank" rel="noopener noreferrer" style={{ color: "#0284c7", textDecoration: "none" }}>LinkedIn</a>
+          </div>
         </div>
       </div>
 
